@@ -90,13 +90,25 @@ namespace gcm
         
         virtual void setDestroyed(bool value) = 0;
         virtual bool isDestroyed() const = 0;
-        virtual void setDamageMeasure(real value) = 0;
-        virtual real getDamageMeasure() const = 0;
         virtual MaterialPtr getMaterial() const = 0;
         virtual void getMainStressComponents(real& s1, real& s2, real& s3) const = 0;
         virtual void createCrack(int direction) = 0;
     	virtual void createCrack(real x, real y, real z) = 0;
         virtual void exciseByCrack() = 0;
+	real damageMeasure {};
+	virtual void setDamageMeasure(real value) {
+            this->damageMeasure = value;
+        }
+        virtual real getDamageMeasure() const {
+            return damageMeasure;
+        }
+        real dissipEnergy {};
+        virtual void setEnergy(real value) {
+            this->dissipEnergy = value;
+        }
+        virtual real getEnergy() const {
+            return dissipEnergy;
+        }
     };
 }
 

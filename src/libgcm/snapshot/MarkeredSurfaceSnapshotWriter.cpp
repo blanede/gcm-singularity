@@ -59,6 +59,8 @@ string MarkeredSurfaceSnapshotWriter::dump(Mesh* mesh, int step, string fileName
     writer->SetInput(grid);
     #else
     writer->SetInputData(grid);
+    writer->SetCompressor(nullptr);
+    writer->SetDataModeToAscii();
     #endif
     writer->Write();
 

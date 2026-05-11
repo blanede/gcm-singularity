@@ -46,6 +46,7 @@ CalcNode& CalcNode::operator=(const CalcNode &src)
     e[2] = src.e[2];
     crackDirection = src.crackDirection;
     damageMeasure = src.damageMeasure;
+    dissipEnergy = src.dissipEnergy;
 
     bodyId = src.bodyId;
     rho = src.rho;

@@ -69,8 +69,8 @@ include_directories(${Boost_INCLUDE_DIRS})
 add_library(gmsh SHARED IMPORTED)
 
 set_target_properties(gmsh PROPERTIES
-    IMPORTED_LOCATION "/home/amisto/gmsh-4.12.0/lib64/libgmsh.so"
-    INTERFACE_INCLUDE_DIRECTORIES "/home/amisto/gmsh-4.12.0/include"
+    IMPORTED_LOCATION "/usr/lib64/libgmsh.so"
+    INTERFACE_INCLUDE_DIRECTORIES "/usr/include"
 )
 
 set(GMSH_LIBRARY gmsh)
